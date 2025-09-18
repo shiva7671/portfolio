@@ -26,6 +26,11 @@ const Projects=()=>{
                 <Title>BooksFinder with OpenAPI Integration</Title>
                 <Description>The user-submitted form data is saved into the database using POST requests. The stored data, structured through database models, is retrieved and displayed using GET requests. This process ensures efficient data handling and presentation between the frontend and backend.</Description>
             </Container>
+            <Container href="https://github.com/shiva7671/session-management-cookies" target="_blank">
+                <PrImage src="https://res.cloudinary.com/dykeae34v/image/upload/v1758175868/session_ilg9ac.png" alt/>
+                <Title>Multi-Step Form Submission Workflow</Title>
+                <Description>A Django app that collects user input (name, age, course) step-by-step using session cookies to store data temporarily without a database. After the final step, data is displayed and saved in SQLite using a model and ModelForm. It demonstrates handling forms, POST requests, setting/getting cookies, and rendering templates.</Description>
+            </Container>
         </MainContainer>
         </>
     )
