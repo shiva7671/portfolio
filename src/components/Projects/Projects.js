@@ -31,6 +31,11 @@ const Projects=()=>{
                 <Title>Multi-Step Form Submission Workflow</Title>
                 <Description>A Django app that collects user input (name, age, course) step-by-step using session cookies to store data temporarily without a database. After the final step, data is displayed and saved in SQLite using a model and ModelForm. It demonstrates handling forms, POST requests, setting/getting cookies, and rendering templates.</Description>
             </Container>
+            <Container href="https://authentication-authorization-1-m8ny.onrender.com/" target="_blank">
+                <PrImage src="https://res.cloudinary.com/dykeae34v/image/upload/v1758701994/e-seva_ghqdyt.png" alt/>
+                <Title>E-Seva Portal</Title>
+                <Description>A Django project for secure user authentication and authorization, featuring signup, login, logout, account management, and session protection. Includes easy transaction and settlement tracking for E-Seva users. Built with custom context processors and decorators for clarity and ease of use.</Description>
+            </Container>
         </MainContainer>
         </>
     )
